@@ -99,7 +99,7 @@ const education = [
     period: "Aug 2023 – Present",
     type: "Degree",
     bullets: [
-      "GPA: 4.38 — Second Class (Upper) Honours / Honours (Distinction)",
+      "GPA: 4.40/5.00 — Second Class (Upper) Honours / Honours (Distinction)",
       "Prospective Specialisation in Machine Learning based Analytics",
     ],
     coursework: [
@@ -122,7 +122,7 @@ const education = [
     period: "Apr 2018 – Apr 2021",
     type: "Diploma",
     bullets: [
-      "GPA: 3.86 — Specialisation in Financial Analytics",
+      "GPA: 3.86/4.00 — Specialisation in Financial Analytics",
       "Director's List (2018–2020)",
     ],
     coursework: [
